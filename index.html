@@ -285,11 +285,35 @@
         <button class="btn" data-act="garage">🛠 Garage</button>
         <button class="btn" data-act="menu">Main Menu</button>
       </div>
+      <div class="ad-728-wrap" id="ad-728-wrap">
+        <div class="ad-728">
+          <script>
+            atOptions = {
+              'key' : 'b82e1c41cd7174880d6bee4cfdd29805',
+              'format' : 'iframe',
+              'height' : 90,
+              'width' : 728,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://bicea.org/22/b82e1c41cd7174880d6bee4cfdd29805"></script>
+        </div>
+      </div>
+      <script>
+        (function () {
+          var w = document.getElementById('ad-728-wrap');
+          if (!w || !window.ResizeObserver) return;
+          new ResizeObserver(function () {
+            if (w.clientWidth) w.style.setProperty('--ad-scale', Math.min(1, w.clientWidth / 728));
+          }).observe(w);
+        })();
+      </script>
     </div>
   </section>
 
   <div id="confetti"></div>
   <pre id="debug" class="hidden"></pre>
   <script type="module" src="/src/main.js"></script>
+  <script data-cfasync="false" src="https://bicea.org/14/98f3514a1d899134cb03328902dae482"></script>
 </body>
 </html>
