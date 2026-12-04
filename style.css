@@ -555,12 +555,12 @@ body:not(.on-menu) #credits-bar { display: none; }
 }
 
 /* Native banner ad (menu screen) */
-.ad-slot { width: 100%; max-width: 100%; overflow: hidden; margin-top: 6px; min-height: 0; }
+.ad-slot { flex: none; width: 100%; max-width: 100%; overflow: hidden; margin-top: 6px; min-height: 0; }
 .ad-slot:empty { display: none; }
 .ad-slot img { max-width: 100%; height: auto; }
 .sponsor-link { align-self: center; font-size: 12px; font-weight: 700; color: var(--ink); opacity: .75; text-decoration: underline; }
 .sponsor-link:hover { opacity: 1; }
 
 /* 728x90 banner (game over screen), scaled down to fit narrow screens */
-.ad-728-wrap { --ad-scale: 1; width: 100%; height: calc(90px * var(--ad-scale)); margin-top: 10px; overflow: hidden; display: flex; justify-content: center; }
+.ad-728-wrap { --ad-scale: 1; flex: none; width: 100%; height: calc(90px * var(--ad-scale)); margin-top: 10px; overflow: hidden; display: flex; justify-content: center; }
 .ad-728 { width: 728px; height: 90px; flex: none; transform: scale(var(--ad-scale)); transform-origin: top center; }
