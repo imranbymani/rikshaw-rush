@@ -553,3 +553,8 @@ body:not(.on-menu) #credits-bar { display: none; }
   #hud .pill.speed b { font-size: 21px; }
   .radio-chip { bottom: 70px; }
 }
+
+/* Native banner ad (menu screen) */
+.ad-slot { width: 100%; max-width: 100%; overflow: hidden; margin-top: 6px; min-height: 0; }
+.ad-slot:empty { display: none; }
+.ad-slot img { max-width: 100%; height: auto; }
