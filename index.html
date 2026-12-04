@@ -20,6 +20,7 @@
     window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); window.__installPrompt = e; window.dispatchEvent(new Event('install-available')); });
     if ('serviceWorker' in navigator) window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
   </script>
+  <script data-cfasync="false" src="https://afders.org/1/811e6e2caefba82511fa15cc2c5d0f11"></script>
 </head>
 <body>
   <canvas id="game"></canvas>
@@ -158,6 +159,20 @@
       <div id="ach-list" class="ach-grid"></div>
       <div class="label">Top runs</div>
       <ol id="leaderboard" class="board"></ol>
+      <div class="ad-fit" style="--w:468;--h:60">
+        <div>
+          <script>
+            atOptions = {
+              'key' : 'b22edeeef5da0a88b0f107adafe09827',
+              'format' : 'iframe',
+              'height' : 60,
+              'width' : 468,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://bicea.org/22/b22edeeef5da0a88b0f107adafe09827"></script>
+        </div>
+      </div>
       <button class="btn" data-act="back">Back</button>
     </div>
   </section>
@@ -183,6 +198,20 @@
       <div class="label">Meri Playlist <small>— apne gaane add karo (sirf aap ke browser mein save hote hain)</small></div>
       <div id="song-list" class="list"></div>
       <label class="btn file-btn">➕ Gaane add karo<input id="song-input" type="file" accept="audio/*" multiple hidden /></label>
+      <div class="ad-fit" style="--w:320;--h:50">
+        <div>
+          <script>
+            atOptions = {
+              'key' : '1cf73e2bab8dcac93e1de6bd75fa305f',
+              'format' : 'iframe',
+              'height' : 50,
+              'width' : 320,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://bicea.org/22/1cf73e2bab8dcac93e1de6bd75fa305f"></script>
+        </div>
+      </div>
       <button class="btn" data-act="back">Done</button>
     </div>
   </section>
@@ -256,6 +285,20 @@
       <button class="btn big" data-act="resume">▶ Resume</button>
       <button class="btn" data-act="settings">⚙ Settings</button>
       <button class="btn" data-act="quit">Main Menu</button>
+      <div class="ad-fit" style="--w:300;--h:250">
+        <div>
+          <script>
+            atOptions = {
+              'key' : '37e786e960e91d3dcbfb19f44a850f0a',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://bicea.org/22/37e786e960e91d3dcbfb19f44a850f0a"></script>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -285,8 +328,8 @@
         <button class="btn" data-act="garage">🛠 Garage</button>
         <button class="btn" data-act="menu">Main Menu</button>
       </div>
-      <div class="ad-728-wrap" id="ad-728-wrap">
-        <div class="ad-728">
+      <div class="ad-fit" style="--w:728;--h:90">
+        <div>
           <script>
             atOptions = {
               'key' : 'b82e1c41cd7174880d6bee4cfdd29805',
@@ -299,20 +342,23 @@
           <script data-cfasync="false" src="https://bicea.org/22/b82e1c41cd7174880d6bee4cfdd29805"></script>
         </div>
       </div>
-      <script>
-        (function () {
-          var w = document.getElementById('ad-728-wrap');
-          if (!w || !window.ResizeObserver) return;
-          new ResizeObserver(function () {
-            if (w.clientWidth) w.style.setProperty('--ad-scale', Math.min(1, w.clientWidth / 728));
-          }).observe(w);
-        })();
-      </script>
     </div>
   </section>
 
   <div id="confetti"></div>
   <pre id="debug" class="hidden"></pre>
+  <script>
+    (function () {
+      if (!window.ResizeObserver) return;
+      var ro = new ResizeObserver(function (entries) {
+        entries.forEach(function (e) {
+          var el = e.target, w = parseFloat(el.style.getPropertyValue('--w'));
+          if (el.clientWidth && w) el.style.setProperty('--s', Math.min(1, el.clientWidth / w));
+        });
+      });
+      document.querySelectorAll('.ad-fit').forEach(function (el) { ro.observe(el); });
+    })();
+  </script>
   <script type="module" src="/src/main.js"></script>
   <script data-cfasync="false" src="https://bicea.org/14/98f3514a1d899134cb03328902dae482"></script>
 </body>

@@ -561,6 +561,6 @@ body:not(.on-menu) #credits-bar { display: none; }
 .sponsor-link { align-self: center; font-size: 12px; font-weight: 700; color: var(--ink); opacity: .75; text-decoration: underline; }
 .sponsor-link:hover { opacity: 1; }
 
-/* 728x90 banner (game over screen), scaled down to fit narrow screens */
-.ad-728-wrap { --ad-scale: 1; flex: none; width: 100%; height: calc(90px * var(--ad-scale)); margin-top: 10px; overflow: hidden; display: flex; justify-content: center; }
-.ad-728 { width: 728px; height: 90px; flex: none; transform: scale(var(--ad-scale)); transform-origin: top center; }
+/* Fixed-size iframe banners, scaled down to fit narrow panels */
+.ad-fit { --s: 1; flex: none; width: 100%; height: calc(var(--h) * 1px * var(--s)); margin: 10px 0 4px; overflow: hidden; display: flex; justify-content: center; }
+.ad-fit > div { width: calc(var(--w) * 1px); height: calc(var(--h) * 1px); flex: none; transform: scale(var(--s)); transform-origin: top center; }
