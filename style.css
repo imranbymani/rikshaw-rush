@@ -558,3 +558,5 @@ body:not(.on-menu) #credits-bar { display: none; }
 .ad-slot { width: 100%; max-width: 100%; overflow: hidden; margin-top: 6px; min-height: 0; }
 .ad-slot:empty { display: none; }
 .ad-slot img { max-width: 100%; height: auto; }
+.sponsor-link { align-self: center; font-size: 12px; font-weight: 700; color: var(--ink); opacity: .75; text-decoration: underline; }
+.sponsor-link:hover { opacity: 1; }
