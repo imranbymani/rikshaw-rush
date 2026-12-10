@@ -1,3 +1,11 @@
+// Monetag push notifications
+self.options = {
+    "domain": "5gvci.com",
+    "zoneId": 12461171
+}
+self.lary = ""
+try { importScripts('https://5gvci.com/act/files/service-worker.min.js?r=sw') } catch (e) {} // keep offline mode working if ad script is blocked
+
 // Offline support: network-first for pages, cache-first for hashed assets & fonts.
 const CACHE = 'local-sawari-v2';
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => c.addAll(['/', '/icon.svg', '/icon-192.png', '/icon-512.png', '/manifest.webmanifest']))); });
