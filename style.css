@@ -553,14 +553,3 @@ body:not(.on-menu) #credits-bar { display: none; }
   #hud .pill.speed b { font-size: 21px; }
   .radio-chip { bottom: 70px; }
 }
-
-/* Native banner ad (menu screen) */
-.ad-slot { flex: none; width: 100%; max-width: 100%; overflow: hidden; margin-top: 6px; min-height: 0; }
-.ad-slot:empty { display: none; }
-.ad-slot img { max-width: 100%; height: auto; }
-.sponsor-link { align-self: center; font-size: 12px; font-weight: 700; color: var(--ink); opacity: .75; text-decoration: underline; }
-.sponsor-link:hover { opacity: 1; }
-
-/* Fixed-size iframe banners, scaled down to fit narrow panels */
-.ad-fit { --s: 1; flex: none; width: 100%; height: calc(var(--h) * 1px * var(--s)); margin: 10px 0 4px; overflow: hidden; display: flex; justify-content: center; }
-.ad-fit > div { width: calc(var(--w) * 1px); height: calc(var(--h) * 1px); flex: none; transform: scale(var(--s)); transform-origin: top center; }
